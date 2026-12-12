@@ -5,33 +5,24 @@ import { errorHandler } from "../../utils/error.js";
 
 const dummyData = [
 
-    //kochi
-    { id: uuidv4(), district: 'Visakhapatnam', location: 'Complex : skoda service', type: 'location' },
-    { id: uuidv4(), district: 'Visakhapatnam', location: 'Railyway station : volkswagen', type: 'location' },
-    { id: uuidv4(), district: 'Visakhapatnam', location: 'Beach : volkswagen', type: 'location' },
+    { id: uuidv4(), district: 'Visakahapatnam', location: 'Rkbeach', type: 'location' },
+    { id: uuidv4(), district: 'Visakahapatnam', location: 'Railyway station', type: 'location' },
+    { id: uuidv4(), district: 'Visakahapatnam', location: 'Complex', type: 'location' },
 
-    //kottayam
+    { id: uuidv4(), district: 'Vizianagaram', location: 'Complex', type: 'location' },
+    { id: uuidv4(), district: 'Vizianagaram', location: 'Railyway station', type: 'location' },
+    { id: uuidv4(), district: 'Vizianagaram', location: 'Out of city', type: 'location' },
 
-    { id: uuidv4(), district: 'Vizianagaram', location: 'ettumanoor : skoda service', type: 'location' },
-    { id: uuidv4(), district: 'Vizianagaram', location: 'kottayam : railway station', type: 'location' },
-    { id: uuidv4(), district: 'Vizianagaram', location: 'thellakom : volkswagen', type: 'location' },
+    { id: uuidv4(), district: 'Hyderabad', location: 'Madhapur', type: 'location' },
+    { id: uuidv4(), district: 'Hyderabad', location: 'Jubliee hills', type: 'location' },
+    { id: uuidv4(), district: 'Hyderabad', location: 'Charminar', type: 'location' },
 
-    //trivandrum
+    { id: uuidv4(), district: 'Chennai', location: 'Railyway station', type: 'location' },
+    { id: uuidv4(), district: 'Chennai', location: 'Tnagar', type: 'location' },
+    { id: uuidv4(), district: 'Chennai', location: 'Out of city', type: 'location' },
 
-    { id: uuidv4(), district: 'Hyderabad', location: 'Nh 66 bybass : kochuveli railway station', type: 'location' },
-    { id: uuidv4(), district: 'Hyderabad', location: 'tampanur : central railway station', type: 'location' },
-    { id: uuidv4(), district: 'Hyderabad', location: 'karim : railway station', type: 'location' },
-
-    //thrissur
-    { id: uuidv4(), district: 'Chennai', location: 'Railyway station : railway station', type: 'location' },
-    { id: uuidv4(), district: 'Chennai', location: 'marina beach : near ganam theater', type: 'location' },
-    { id: uuidv4(), district: 'Chennai', location: 'T nagar : evm mg', type: 'location' },
-    
-
-    //calicut
-    { id:uuidv4() , district: 'Calicut', location: 'calicut : railway', type: 'location' },
-    { id: uuidv4(), district: 'Calicut', location: 'calicut : airport', type: 'location' },
-    { id: uuidv4(), district: 'Calicut', location: 'pavangad : evm nissan', type: 'location' },
+    { id: uuidv4(), district: 'Bnaglore', location: 'Railyway station', type: 'location' },
+    { id: uuidv4(), district: 'Bnaglore', location: 'Out of city', type: 'location' },
     
 
     //cars
